@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "title": "Abajour Tahina",
+    "imageUrl": "assets/works/abajour-tahina1651286843956.jpg",
+    "categoryId": 1,
+    "userId": 1,
+    "category": {
+      "id": 1,
+      "name": "Objets"
+    }
+  },
+  {
+    "id": 2,
+    "title": "Appartement Paris V",
+    "imageUrl": "assets/works/appartement-paris-v1651287270508.jpg",
+    "categoryId": 2,
+    "userId": 1,
+    "category": {
+      "id": 2,
+      "name": "Appartements"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Restaurant Sushisen - Londres",
+    "imageUrl": "assets/works/restaurant-sushisen-londres1651287319271.jpg",
+    "categoryId": 3,
+    "userId": 1,
+    "category": {
+      "id": 3,
+      "name": "Hotels & restaurants"
+    }
+  },
+  {
+    "id": 4,
+    "title": "Villa “La Balisiere” - Port Louis",
+    "imageUrl": "assets/works/la-balisiere1651287350102.jpg",
+    "categoryId": 2,
+    "userId": 1,
+    "category": {
+      "id": 2,
+      "name": "Appartements"
+    }
+  },
+  {
+    "id": 5,
+    "title": "Structures Thermopolis",
+    "imageUrl": "assets/works/structures-thermopolis1651287380258.jpg",
+    "categoryId": 1,
+    "userId": 1,
+    "category": {
+      "id": 1,
+      "name": "Objets"
+    }
+  },
+  {
+    "id": 6,
+    "title": "Appartement Paris X",
+    "imageUrl": "assets/works/appartement-paris-x1651287435459.jpg",
+    "categoryId": 2,
+    "userId": 1,
+    "category": {
+      "id": 2,
+      "name": "Appartements"
+    }
+  },
+  {
+    "id": 7,
+    "title": "Pavillon “Le coteau” - Cassis",
+    "imageUrl": "assets/works/le-coteau-cassis1651287469876.jpg",
+    "categoryId": 2,
+    "userId": 1,
+    "category": {
+      "id": 2,
+      "name": "Appartements"
+    }
+  },
+  {
+    "id": 8,
+    "title": "Villa Ferneze - Isola d’Elba",
+    "imageUrl": "assets/works/villa-ferneze1651287511604.jpg",
+    "categoryId": 2,
+    "userId": 1,
+    "category": {
+      "id": 2,
+      "name": "Appartements"
+    }
+  },
+  {
+    "id": 9,
+    "title": "Appartement Paris XVIII",
+    "imageUrl": "assets/works/appartement-paris-xviii1651287541053.jpg",
+    "categoryId": 2,
+    "userId": 1,
+    "category": {
+      "id": 2,
+      "name": "Appartements"
+    }
+  },
+  {
+    "id": 32,
+    "title": "Bar “Lullaby” - Paris",
+    "imageUrl": "assets/works/bar-lullaby-paris1707219524645.jpg",
+    "categoryId": 3,
+    "userId": 1,
+    "category": {
+      "id": 3,
+      "name": "Hotels & restaurants"
+    }
+  },
+  {
+    "id": 36,
+    "title": "Hotel First Arte - New Delhi",
+    "imageUrl": "assets/works/hotel-first-arte-new-delhi170721957064217077369002731707738941977.jpg",
+    "categoryId": 3,
+    "userId": 1,
+    "category": {
+      "id": 3,
+      "name": "Hotels & restaurants"
+    }
+  }
+]
