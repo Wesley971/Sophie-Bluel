@@ -7,10 +7,14 @@ const filters = document.querySelector(".filters");
 // Définit une fonction asynchrone pour charger les projets depuis l'API
 async function loadProjects() {
     // Effectue une requête GET vers l'API pour récupérer les travaux
-    const response = await fetch("http://localhost:5678/api/works");
-    
-    // Attend la réponse de l'API et la convertit en JSON
-    return await response.json();
+    // Sans API locale (version en ligne sur GitHub Pages), on lit une copie statique des données
+    try {
+        const response = await fetch("http://localhost:5678/api/works");
+        return await response.json();
+    } catch {
+        const response = await fetch("data/works.json");
+        return await response.json();
+    }
 }
 
 // Définit une fonction pour créer un élément de projet à partir d'un objet photo
@@ -50,10 +54,14 @@ async function showProjects() {
 // Définit une fonction asynchrone pour charger les catégories depuis l'API
 async function loadCategories() {
     // Effectue une requête GET vers l'API pour récupérer les catégories
-    const response = await fetch("http://localhost:5678/api/categories");
-    
-    // Attend la réponse de l'API et la convertit en JSON
-    return await response.json();
+    // Sans API locale (version en ligne sur GitHub Pages), on lit une copie statique des données
+    try {
+        const response = await fetch("http://localhost:5678/api/categories");
+        return await response.json();
+    } catch {
+        const response = await fetch("data/categories.json");
+        return await response.json();
+    }
 }
 
 // Définit une fonction pour afficher les boutons de filtrage des catégories
