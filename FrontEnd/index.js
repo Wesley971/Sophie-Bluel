@@ -4,11 +4,15 @@ const gallery = document.querySelector(".gallery");
 // Sélectionne l'élément avec la classe 'filters' du DOM 
 const filters = document.querySelector(".filters");
 
+// Sur GitHub Pages, pas d'API locale : on évite d'appeler localhost (le navigateur pourrait demander une autorisation)
+const IS_ONLINE_DEMO = location.hostname.endsWith("github.io");
+
 // Définit une fonction asynchrone pour charger les projets depuis l'API
 async function loadProjects() {
     // Effectue une requête GET vers l'API pour récupérer les travaux
     // Sans API locale (version en ligne sur GitHub Pages), on lit une copie statique des données
     try {
+        if (IS_ONLINE_DEMO) throw new Error("démo en ligne");
         const response = await fetch("http://localhost:5678/api/works");
         return await response.json();
     } catch {
@@ -56,6 +60,7 @@ async function loadCategories() {
     // Effectue une requête GET vers l'API pour récupérer les catégories
     // Sans API locale (version en ligne sur GitHub Pages), on lit une copie statique des données
     try {
+        if (IS_ONLINE_DEMO) throw new Error("démo en ligne");
         const response = await fetch("http://localhost:5678/api/categories");
         return await response.json();
     } catch {
